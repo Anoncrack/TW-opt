@@ -1,0 +1,5 @@
+{
+  "name": "Tailwind Class Optimizer",
+  "description": "A tool to analyze React/HTML code for repeated Tailwind CSS class patterns, helping developers identify candidates for abstraction and component creation.",
+  "requestFramePermissions": []
+}
